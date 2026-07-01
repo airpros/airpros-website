@@ -1,12 +1,1 @@
-Air Pros Heating & Cooling Website
-
-How to publish:
-1. Upload this entire folder or ZIP to Netlify.
-2. Netlify will create one live website link.
-3. Add that link to your Google Business Profile.
-
-Contact form note:
-The form currently opens the visitor's email app. To receive direct website form submissions, connect Netlify Forms, Formspree, or another form service later.
-
-To add truck photos later:
-Place truck photos in the images folder and replace image references in the HTML.
+Air Pros Heating & Cooling professional static website. Upload all files in this folder to the root of your GitHub repository. GitHub Pages: deploy from main branch / root. Main page is index.html. Contact form uses mailto and opens the visitor email app; for a true online form, connect Formspree, Netlify Forms, or a hosting email service.
